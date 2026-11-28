@@ -175,6 +175,9 @@ for (const project of loadProjects()) {
   const d = loadDeployments('local');
   delete d['launch-test'];
   fs.writeFileSync(path.join(ROOT, 'deployments', 'local.json'), JSON.stringify(d));
+  // The live kill clock starts at launchAt, so a project deployed ahead is never stopped before it opens.
+  const runSrc = fs.readFileSync(path.join(ROOT, 'bot', 'run.js'), 'utf8');
+  assert.ok(runSrc.includes('openedAt + project.kill.afterHours'), 'live kill must count from launchAt');
   console.log('ok  launch time');
 }
 

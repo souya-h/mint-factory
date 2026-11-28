@@ -173,7 +173,10 @@ async function runProject(project) {
     }
     ps.lastSupply = Number(supply);
 
-    if (project.kill && now > dep.deployedAt + project.kill.afterHours * 3600 && supply < BigInt(project.kill.minMints)) {
+    // The clock starts when minting opens, not at deployment: a project deployed ahead of its launch
+    // has had no chance to sell before launchAt.
+    const openedAt = Math.max(dep.deployedAt, project.launchAt ? Math.floor(Date.parse(project.launchAt) / 1000) : 0);
+    if (project.kill && now > openedAt + project.kill.afterHours * 3600 && supply < BigInt(project.kill.minMints)) {
       kill(`live: ${supply} mints < ${project.kill.minMints} after ${project.kill.afterHours}h`);
       return finish();
     }

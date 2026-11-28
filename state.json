@@ -54,9 +54,7 @@
       ],
       "engagement": 0,
       "engagementDay": "2026-11-27",
-      "engagementAt": 1795738653,
-      "killed": true,
-      "killedReason": "live: 0 mints < 20 after 72h"
+      "engagementAt": 1795738653
     },
     "tx-haiku": {
       "postCount": 0,
