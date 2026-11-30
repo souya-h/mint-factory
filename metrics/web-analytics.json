@@ -1,32 +1,16 @@
 {
-  "updated": "2026-11-29T00:17:35.956Z",
+  "updated": "2026-11-30T00:17:36.257Z",
   "yesterday": {
-    "from": "2026-11-28",
-    "to": "2026-11-28",
-    "views": 2,
-    "visits": 2,
-    "pages": [
-      {
-        "path": "/mint-factory/hash-haiku/",
-        "views": 1,
-        "visits": 1
-      },
-      {
-        "path": "/mint-factory/",
-        "views": 1,
-        "visits": 1
-      }
-    ],
-    "referrers": [
-      {
-        "host": "(direct)",
-        "views": 2
-      }
-    ]
+    "from": "2026-11-29",
+    "to": "2026-11-29",
+    "views": 0,
+    "visits": 0,
+    "pages": [],
+    "referrers": []
   },
   "week": {
-    "from": "2026-11-22",
-    "to": "2026-11-28",
+    "from": "2026-11-23",
+    "to": "2026-11-29",
     "views": 4,
     "visits": 4,
     "pages": [
