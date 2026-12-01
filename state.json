@@ -93,15 +93,15 @@
         "2127225517040447799"
       ],
       "engagement": 0,
-      "engagementDay": "2026-11-28",
-      "engagementAt": 1795825063
+      "engagementDay": "2026-12-01",
+      "engagementAt": 1796084266
     }
   },
-  "day": "2026-11-30",
-  "postsToday": 3,
+  "day": "2026-12-01",
+  "postsToday": 0,
   "replies": {
     "sinceId": "2127406755584123215",
-    "day": "2026-11-30",
+    "day": "2026-12-01",
     "count": 0,
     "userId": "2122782114831847424",
     "inbox": [
@@ -117,5 +117,5 @@
     ]
   },
   "briefDay": "2026-11-30",
-  "webStatsDay": "2026-11-30"
+  "webStatsDay": "2026-12-01"
 }
