@@ -1943,3 +1943,9 @@ ts,slug,status,supply,revenueEth,posts,engagement
 2026-12-01T19:17:41.409Z,onchain-2026,paused,0,0,3,0
 2026-12-01T19:17:41.409Z,testnet-check,paused,0,0,0,0
 2026-12-01T19:17:41.409Z,tx-haiku,paused,0,0,0,0
+2026-12-01T20:17:41.679Z,daily-block,paused,0,0,3,0
+2026-12-01T20:17:41.679Z,daily-haiku,teaser,0,0,13,0
+2026-12-01T20:17:41.679Z,hash-haiku,live,0,0,30,0
+2026-12-01T20:17:41.679Z,onchain-2026,paused,0,0,3,0
+2026-12-01T20:17:41.679Z,testnet-check,paused,0,0,0,0
+2026-12-01T20:17:41.679Z,tx-haiku,paused,0,0,0,0
