@@ -1973,3 +1973,9 @@ ts,slug,status,supply,revenueEth,posts,engagement
 2026-12-02T00:17:32.645Z,onchain-2026,paused,0,0,3,0
 2026-12-02T00:17:32.645Z,testnet-check,paused,0,0,0,0
 2026-12-02T00:17:32.645Z,tx-haiku,paused,0,0,0,0
+2026-12-02T01:17:38.843Z,daily-block,paused,0,0,3,0
+2026-12-02T01:17:38.843Z,daily-haiku,teaser,0,0,13,0
+2026-12-02T01:17:38.843Z,hash-haiku,live,0,0,31,0
+2026-12-02T01:17:38.843Z,onchain-2026,paused,0,0,3,0
+2026-12-02T01:17:38.843Z,testnet-check,paused,0,0,0,0
+2026-12-02T01:17:38.843Z,tx-haiku,paused,0,0,0,0
