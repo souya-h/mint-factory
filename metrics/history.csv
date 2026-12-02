@@ -1985,3 +1985,9 @@ ts,slug,status,supply,revenueEth,posts,engagement
 2026-12-02T02:17:40.057Z,onchain-2026,paused,0,0,3,0
 2026-12-02T02:17:40.057Z,testnet-check,paused,0,0,0,0
 2026-12-02T02:17:40.057Z,tx-haiku,paused,0,0,0,0
+2026-12-02T03:17:37.959Z,daily-block,paused,0,0,3,0
+2026-12-02T03:17:37.959Z,daily-haiku,teaser,0,0,14,0
+2026-12-02T03:17:37.959Z,hash-haiku,live,0,0,31,0
+2026-12-02T03:17:37.959Z,onchain-2026,paused,0,0,3,0
+2026-12-02T03:17:37.959Z,testnet-check,paused,0,0,0,0
+2026-12-02T03:17:37.959Z,tx-haiku,paused,0,0,0,0
