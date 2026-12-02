@@ -106,11 +106,11 @@
       "engagementAt": 1796084266
     }
   },
-  "day": "2026-12-01",
-  "postsToday": 5,
+  "day": "2026-12-02",
+  "postsToday": 0,
   "replies": {
     "sinceId": "2127814396898656591",
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "count": 0,
     "userId": "2122782114831847424",
     "inbox": [
@@ -126,7 +126,7 @@
     ]
   },
   "briefDay": "2026-12-01",
-  "webStatsDay": "2026-12-01",
+  "webStatsDay": "2026-12-02",
   "gifts": {
     "list": []
   }
