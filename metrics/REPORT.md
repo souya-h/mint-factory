@@ -1,6 +1,6 @@
 # Report
 
-Updated 2026-12-02T23:17:47.598Z (chain: base, posts today: 3/6)
+Updated 2026-12-03T00:17:43.902Z (chain: base, posts today: 0/6)
 
 | project | status | mints | revenue (ETH) | posts | engagement | note |
 |---|---|---|---|---|---|---|
