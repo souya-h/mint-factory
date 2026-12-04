@@ -71,7 +71,9 @@
       "announced": [
         "2026-12-01T12:00:00Z",
         "2026-12-01T17:00:00Z"
-      ]
+      ],
+      "killed": true,
+      "killedReason": "live: 0 mints < 20 after 72h"
     },
     "tx-haiku": {
       "postCount": 0,
