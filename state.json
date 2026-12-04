@@ -108,15 +108,15 @@
         "2128312674169630934"
       ],
       "engagement": 0,
-      "engagementDay": "2026-12-01",
-      "engagementAt": 1796084266
+      "engagementDay": "2026-12-04",
+      "engagementAt": 1796343457
     }
   },
-  "day": "2026-12-03",
-  "postsToday": 3,
+  "day": "2026-12-04",
+  "postsToday": 0,
   "replies": {
     "sinceId": "2128131509228011796",
-    "day": "2026-12-03",
+    "day": "2026-12-04",
     "count": 0,
     "userId": "2122782114831847424",
     "inbox": [
@@ -132,7 +132,7 @@
     ]
   },
   "briefDay": "2026-12-03",
-  "webStatsDay": "2026-12-03",
+  "webStatsDay": "2026-12-04",
   "gifts": {
     "list": []
   }
