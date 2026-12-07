@@ -1,11 +1,11 @@
 # Report
 
-Updated 2026-12-07T01:17:34.288Z (chain: base, posts today: 0/6)
+Updated 2026-12-07T02:17:38.560Z (chain: base, posts today: 1/6)
 
 | project | status | mints | revenue (ETH) | posts | engagement | note |
 |---|---|---|---|---|---|---|
 | daily-block | paused | 0 | 0 | 3 | 0 |  |
-| daily-haiku | teaser | 0 | 0 | 18 | 0 |  |
+| daily-haiku | teaser | 0 | 0 | 19 | 0 |  |
 | hash-haiku | killed | 0 | 0 | 35 | 0 | live: 0 mints < 20 after 72h |
 | onchain-2026 | paused | 0 | 0 | 3 | 0 |  |
 | testnet-check | paused | 0 | 0 | 0 | 0 |  |
