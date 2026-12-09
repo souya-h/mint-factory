@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-08T03:37:31.617Z",
+  "updated": "2026-12-09T01:55:16.335Z",
   "yesterday": {
-    "from": "2026-12-07",
-    "to": "2026-12-07",
+    "from": "2026-12-08",
+    "to": "2026-12-08",
     "views": 0,
     "visits": 0,
     "pages": [],
     "referrers": []
   },
   "week": {
-    "from": "2026-12-01",
-    "to": "2026-12-07",
-    "views": 5,
-    "visits": 4,
+    "from": "2026-12-02",
+    "to": "2026-12-08",
+    "views": 2,
+    "visits": 2,
     "pages": [
       {
         "path": "/mint-factory/hash-haiku/",
-        "views": 4,
-        "visits": 3
+        "views": 1,
+        "visits": 1
       },
       {
         "path": "/mint-factory/",
@@ -28,11 +28,7 @@
     "referrers": [
       {
         "host": "(direct)",
-        "views": 4
-      },
-      {
-        "host": "souya-h.github.io",
-        "views": 1
+        "views": 2
       }
     ]
   }
