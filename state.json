@@ -122,11 +122,11 @@
       "killedReason": "teaser: engagement 0 < 5 after 20 posts"
     }
   },
-  "day": "2026-12-10",
+  "day": "2026-12-11",
   "postsToday": 0,
   "replies": {
     "sinceId": "2128660052047180184",
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "count": 0,
     "userId": "2122782114831847424",
     "inbox": [
@@ -142,7 +142,7 @@
     ]
   },
   "briefDay": "2026-12-10",
-  "webStatsDay": "2026-12-10",
+  "webStatsDay": "2026-12-11",
   "gifts": {
     "list": []
   }
