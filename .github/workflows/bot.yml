@@ -65,7 +65,8 @@ jobs:
           next=$(( (now / 3600 + 1) * 3600 + 17 * 60 ))
           sleep $(( next - now ))
           others=$(gh api "repos/${{ github.repository }}/actions/workflows/bot.yml/runs?per_page=20" \
-            --jq '[.workflow_runs[] | select((.status == "queued" or .status == "in_progress" or .status == "waiting" or .status == "pending") and .id != ${{ github.run_id }})] | length')
+            --jq '[.workflow_runs[] | select((.status == "queued" or .status == "in_progress" or .status == "waiting" or .status == "pending") and .id != ${{ github.run_id }} and ((.created_at | fromdateiso8601) > (now - 7200)))] | length')
+          # A run stuck in "queued" for hours (a GitHub-side ghost that cannot be cancelled) must not break the chain.
           if [ "$others" = "0" ]; then
             gh workflow run bot.yml --ref main
           else
