@@ -22,15 +22,16 @@
   },
   "brief": {
     "hourUTC": 22,
-    "queries": [
+    "queries": [],
+    "maxReads": 0,
+    "minFollowers": 1000,
+    "maxFollowers": 20000,
+    "keep": 5,
+    "pausedQueries": [
       "(\"onchain art\" OR \"generative art\" OR genart) -giveaway -airdrop -whitelist -wl -payout -trading -lang:ja",
       "(haiku OR poetry) (onchain OR generative OR nft) -giveaway -lang:ja",
       "(artblocks OR @artblocks_io OR fxhash OR \"onchain poetry\" OR \"code poetry\") -giveaway -airdrop -commission -lang:ja"
-    ],
-    "maxReads": 30,
-    "minFollowers": 1000,
-    "maxFollowers": 20000,
-    "keep": 5
+    ]
   },
   "author": {
     "name": "Souya Handa",
