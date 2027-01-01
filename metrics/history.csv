@@ -5561,3 +5561,9 @@ ts,slug,status,supply,revenueEth,posts,engagement
 2027-01-01T17:17:43.388Z,onchain-2026,paused,0,0,3,0
 2027-01-01T17:17:43.388Z,testnet-check,paused,0,0,0,0
 2027-01-01T17:17:43.388Z,tx-haiku,paused,0,0,0,0
+2027-01-01T18:17:40.471Z,daily-block,paused,0,0,3,0
+2027-01-01T18:17:40.471Z,daily-haiku,killed,0,0,20,0
+2027-01-01T18:17:40.471Z,hash-haiku,killed,0,0,35,0
+2027-01-01T18:17:40.471Z,onchain-2026,paused,0,0,3,0
+2027-01-01T18:17:40.471Z,testnet-check,paused,0,0,0,0
+2027-01-01T18:17:40.471Z,tx-haiku,paused,0,0,0,0
